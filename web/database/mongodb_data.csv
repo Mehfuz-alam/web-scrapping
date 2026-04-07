@@ -1,0 +1,43 @@
+_id,name,course,price,time,email_id,phone_number,address,qty,rating,size,status,tags,companyName,product,courseOffered,Faculty
+6916235a968e7767d27ac489,Elon,Data Science master,25000.0,Regular,,,,,,,,,,,,
+69162375968e7767d27ac48a,,,,,elon@tesla.com,123556656566.0,36 Floor town connecticut,,,,,,,,,
+69162388968e7767d27ac48b,Amy,,,,,,Apple st 652,,,,,,,,,
+69162388968e7767d27ac48c,Hannah,,,,,,Mountain 21,,,,,,,,,
+69162388968e7767d27ac48d,Michael,,,,,,Valley 345,,,,,,,,,
+69162388968e7767d27ac48e,Sandy,,,,,,Ocean blvd 2,,,,,,,,,
+69162388968e7767d27ac48f,Betty,,,,,,Green Grass 1,,,,,,,,,
+69162388968e7767d27ac490,Richard,,,,,,Sky st 331,,,,,,,,,
+69162388968e7767d27ac491,Susan,,,,,,One way 98,,,,,,,,,
+69162388968e7767d27ac492,Vicky,,,,,,Yellow Garden 2,,,,,,,,,
+69162388968e7767d27ac493,Ben,,,,,,Park Lane 38,,,,,,,,,
+69162388968e7767d27ac494,William,,,,,,Central st 954,,,,,,,,,
+69162388968e7767d27ac495,Chuck,,,,,,Main Road 989,,,,,,,,,
+69162388968e7767d27ac496,Viola,,,,,,Sideway 1633,,,,,,,,,
+691623a9968e7767d27ac497,notebook,,,,,,,50.0,"[{'score': 8}, {'score': 9}]","{'height': 11, 'width': 8.5, 'unit': 'in'}",A,"['college-ruled', 'perforated']",,,,
+691623c6968e7767d27ac498,,,,,,,,,,,,,nvidia,Affordable AI,Machine Learning with Deployment,
+691623c6968e7767d27ac499,,,,,,,,,,,,,nvidia,Affordable AI,Deep Learning for NLP and Computer vision,
+691623c6968e7767d27ac49a,,,,,,,,,,,,,nvidia,Master Program,Data Science Masters Program,
+3,,,,,,,,,,,,,nvidia,,,XYZ
+4,,,,,,,,,,,,,nvidia,,,ABC
+5,,,,,,,,,,,,,nvidia,,,PQR
+69d53fe7cf3064ebbdb5dce4,Elon,Data Science master,25000.0,Regular,,,,,,,,,,,,
+69d53ffbcf3064ebbdb5dce5,,,,,elon@tesla.com,123556656566.0,36 Floor town connecticut,,,,,,,,,
+69d5413ecf3064ebbdb5dce6,Amy,,,,,,Apple st 652,,,,,,,,,
+69d5413ecf3064ebbdb5dce7,Hannah,,,,,,Mountain 21,,,,,,,,,
+69d5413ecf3064ebbdb5dce8,Michael,,,,,,Valley 345,,,,,,,,,
+69d5413ecf3064ebbdb5dce9,Sandy,,,,,,Ocean blvd 2,,,,,,,,,
+69d5413ecf3064ebbdb5dcea,Betty,,,,,,Green Grass 1,,,,,,,,,
+69d5413ecf3064ebbdb5dceb,Richard,,,,,,Sky st 331,,,,,,,,,
+69d5413ecf3064ebbdb5dcec,Susan,,,,,,One way 98,,,,,,,,,
+69d5413ecf3064ebbdb5dced,Vicky,,,,,,Yellow Garden 2,,,,,,,,,
+69d5413ecf3064ebbdb5dcee,Ben,,,,,,Park Lane 38,,,,,,,,,
+69d5413ecf3064ebbdb5dcef,William,,,,,,Central st 954,,,,,,,,,
+69d5413ecf3064ebbdb5dcf0,Chuck,,,,,,Main Road 989,,,,,,,,,
+69d5413ecf3064ebbdb5dcf1,Viola,,,,,,Sideway 1633,,,,,,,,,
+69d54140cf3064ebbdb5dcf2,notebook,,,,,,,50.0,"[{'score': 8}, {'score': 9}]","{'height': 11, 'width': 8.5, 'unit': 'in'}",A,"['college-ruled', 'perforated']",,,,
+69d54142cf3064ebbdb5dcf3,,,,,,,,,,,,,datascilearn,Affordable AI,Machine Learning with Deployment,
+69d54142cf3064ebbdb5dcf4,,,,,,,,,,,,,datascilearn,Affordable AI,Deep Learning for NLP and Computer vision,
+69d54142cf3064ebbdb5dcf5,,,,,,,,,,,,,datascilearn,Master Program,Data Science Masters Program,
+6,,,,,,,,,,,,,datascilearn,,,XYZ
+7,,,,,,,,,,,,,datascilearn,,,ABC
+8,,,,,,,,,,,,,datsscilearn,,,PQR

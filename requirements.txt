@@ -5,3 +5,5 @@ scrapy
 pandas
 selenium
 openpyxl
+pymongo
+mysql-connector-python
